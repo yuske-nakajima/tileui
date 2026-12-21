@@ -18,7 +18,7 @@
 		"dist"
 	],
 	"sideEffects": false,
-	"packageManager": "pnpm@12.27.0",
+	"packageManager": "pnpm@12.29.0",
 	"scripts": {
 		"dev": "vite",
 		"dev:bg": "vite > /dev/null 2>&1 & echo $! > .vite.pid && echo 'Vite started (PID:'$(cat .vite.pid)')'",
@@ -55,12 +55,12 @@
 		"url": "https://github.com/yuske-nakajima/tileui/issues"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
-		"@playwright/test": "1.65.2",
-		"jsdom": "31.0.1",
+		"@biomejs/biome": "2.6.11",
+		"@playwright/test": "1.66.0",
+		"jsdom": "31.3.0",
 		"terser": "5.51.4",
 		"typescript": "7.0.2",
-		"vite": "8.4.1",
+		"vite": "8.4.2",
 		"vitest": "5.1.2"
 	}
 }
